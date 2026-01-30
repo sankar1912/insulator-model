@@ -1,0 +1,10 @@
+RAW_DATA_DIR = "data/raw"
+PROCESSED_DIR = "data/processed"
+
+IMG_SIZE = (640, 640)
+
+TRAIN_RATIO = 0.7
+VAL_RATIO = 0.2
+TEST_RATIO = 0.1
+
+RANDOM_SEED = 42
